@@ -1,4 +1,4 @@
-"""Name a tiny holiday for today."""
+"""Name a tiny holiday for today: Second-Sock Amnesty Day, celebrated today."""
 
 import os
 from pathlib import Path
